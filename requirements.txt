@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+pandas
+numpy
+torch
+sentence-transformers
+langchain-text-splitters
+faiss-cpu
+streamlit
+ipykernel
+pytests

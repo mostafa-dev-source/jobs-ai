@@ -1,0 +1,224 @@
+{
+  "model": "qwen2.5:3b",
+  "method": "Fixed retrieved context; no embeddings or reranking",
+  "metrics": {
+    "cases": 10,
+    "automatic_pass_rate": 0.1,
+    "citation_validation_rate": 0.1,
+    "field_check_rate": 0.1,
+    "language_check_rate": 0.1,
+    "median_latency_seconds": 18.837091399999963,
+    "mean_latency_seconds": 18.583731210000042,
+    "invalid_or_uncited_positive_rate": 1
+  },
+  "results": [
+    {
+      "case": "company",
+      "query": "ما اسم الشركة التي أعلنت عن وظيفة Surgical Physician Assistant؟",
+      "expected": "NOYA Clinics",
+      "no_match_case": false,
+      "job_id": "9ce19b85-6172-412f-9437-9ed13f2c11c1",
+      "title": "Surgical Physician Assistant",
+      "source_url": "https://sabbar.com/ar/jobs/c-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-r-Surgical-Physician-Assistant/id-9ce19b85-6172-412f-9437-9ed13f2c11c1",
+      "context": "[{\"reference\": 1, \"title\": \"Surgical Physician Assistant\", \"company\": \"NOYA Clinics\", \"location\": \"الرياض\", \"employment_type\": \"دوام كامل\", \"workplace\": \"بالموقع\", \"salary_amount\": null, \"salary_currency\": null, \"salary_unit\": null, \"salary_display\": \"غير مذكور\", \"experience\": \"تتطلب ٥-١٠ سنوات خبرة\", \"requirements\": [\"تتطلب ٥-١٠ سنوات خبرة\"], \"date_posted\": \"2026-12-22\", \"valid_through\": \"2027-01-20T00:00:00+03:00\", \"matched_excerpt\": \"About the Role\\nNOYA Clinics in Riyadh, Saudi Arabia is seeking a Surgical Physician Assistant for a full-time position. In this 5-10 years of experience required role, you will be responsible for providing medical and surgical support to surgeons and consultants during operations and procedures, ensuring patient safety and high-quality medical services in accordance with approved standards.\\nResponsibilities\\nAssist surgeons and consultants during surgical operations and procedures within the scope of professional qualifications and privileges.\\nPrepare patients for surgical procedures and ensure all required medical assessments and investigations are completed.\\nReview patients' medical histories and confirm their readiness for surgical procedures.\", \"description\": \"About the Role\\nNOYA Clinics in Riyadh, Saudi Arabia is seeking a Surgical Physician Assistant for a full-time position. In this 5-10 years of experience required role, you will be responsible for providing medical and surgical support to surgeons and consultants during operations and procedures, ensuring patient safety and high-quality medical services in accordance with approved standards.\\nResponsibilities\\nAssist surgeons and consultants during surgical operations and procedures within the scope of professional qualifications and privileges.\\nPrepare patients for surgical procedures and ensure all required medical assessments and investigations are completed.\\nReview patients' medical histories and confirm their readiness for surgical procedures.\\nAssist in preparing the operating room, surgical instruments, and required medical supplies.\\nProvide surgical assistance during operations under the supervision of the responsible surgeon.\\nMonitor patients' medical conditions during and after surgical procedures.\\nParticipate in providing post-operative care and monitoring patient recovery.\\nMaintain accurate medical records and document all relevant procedures and interventions.\\nComply with infection control, sterilization, and patient safety policies.\\nCoordinate with anesthesiologists, nursing staff, and other healthcare professionals.\\nRespond to medical emergencies within the scope of professional qualifications and clinical privileges.\\nComply with the facility's approved medical policies and procedures.\\nQualifications and Requirements\\nBachelor's Degree in Medicine and Surgery (MBBS).\\nValid professional classification and registration with the Saudi Commission for Health Specialties (SCFHS).\\nValid license to practice in Saudi Arabia.\\nPrevious experience in surgical practice or \"}]",
+      "raw_response": "{\"answer\": \"اسم الشركة التي أعلنت عن وظيفة Surgical Physician Assistant هو NOYA Clinics.\", \"references\": [1]}",
+      "seconds": 29.30573190000041,
+      "answer": "اسم الشركة التي أعلنت عن وظيفة Surgical Physician Assistant هو NOYA Clinics.",
+      "citation_valid": false,
+      "field_checks_passed": false,
+      "automatic_pass": false,
+      "error": "Inconsistent citations",
+      "language_ok": false,
+      "references": [
+        1
+      ]
+    },
+    {
+      "case": "city",
+      "query": "في أي مدينة تقع وظيفة Surgical Physician Assistant؟",
+      "expected": "الرياض",
+      "no_match_case": false,
+      "job_id": "9ce19b85-6172-412f-9437-9ed13f2c11c1",
+      "title": "Surgical Physician Assistant",
+      "source_url": "https://sabbar.com/ar/jobs/c-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-r-Surgical-Physician-Assistant/id-9ce19b85-6172-412f-9437-9ed13f2c11c1",
+      "context": "[{\"reference\": 1, \"title\": \"Surgical Physician Assistant\", \"company\": \"NOYA Clinics\", \"location\": \"الرياض\", \"employment_type\": \"دوام كامل\", \"workplace\": \"بالموقع\", \"salary_amount\": null, \"salary_currency\": null, \"salary_unit\": null, \"salary_display\": \"غير مذكور\", \"experience\": \"تتطلب ٥-١٠ سنوات خبرة\", \"requirements\": [\"تتطلب ٥-١٠ سنوات خبرة\"], \"date_posted\": \"2026-12-22\", \"valid_through\": \"2027-01-20T00:00:00+03:00\", \"matched_excerpt\": \"About the Role\\nNOYA Clinics in Riyadh, Saudi Arabia is seeking a Surgical Physician Assistant for a full-time position. In this 5-10 years of experience required role, you will be responsible for providing medical and surgical support to surgeons and consultants during operations and procedures, ensuring patient safety and high-quality medical services in accordance with approved standards.\\nResponsibilities\\nAssist surgeons and consultants during surgical operations and procedures within the scope of professional qualifications and privileges.\\nPrepare patients for surgical procedures and ensure all required medical assessments and investigations are completed.\\nReview patients' medical histories and confirm their readiness for surgical procedures.\", \"description\": \"About the Role\\nNOYA Clinics in Riyadh, Saudi Arabia is seeking a Surgical Physician Assistant for a full-time position. In this 5-10 years of experience required role, you will be responsible for providing medical and surgical support to surgeons and consultants during operations and procedures, ensuring patient safety and high-quality medical services in accordance with approved standards.\\nResponsibilities\\nAssist surgeons and consultants during surgical operations and procedures within the scope of professional qualifications and privileges.\\nPrepare patients for surgical procedures and ensure all required medical assessments and investigations are completed.\\nReview patients' medical histories and confirm their readiness for surgical procedures.\\nAssist in preparing the operating room, surgical instruments, and required medical supplies.\\nProvide surgical assistance during operations under the supervision of the responsible surgeon.\\nMonitor patients' medical conditions during and after surgical procedures.\\nParticipate in providing post-operative care and monitoring patient recovery.\\nMaintain accurate medical records and document all relevant procedures and interventions.\\nComply with infection control, sterilization, and patient safety policies.\\nCoordinate with anesthesiologists, nursing staff, and other healthcare professionals.\\nRespond to medical emergencies within the scope of professional qualifications and clinical privileges.\\nComply with the facility's approved medical policies and procedures.\\nQualifications and Requirements\\nBachelor's Degree in Medicine and Surgery (MBBS).\\nValid professional classification and registration with the Saudi Commission for Health Specialties (SCFHS).\\nValid license to practice in Saudi Arabia.\\nPrevious experience in surgical practice or \"}]",
+      "raw_response": "{\"answer\": \"تقع وظيفة Surgical Physician Assistant في مدينة الرياض.\", \"references\": [1]}",
+      "seconds": 18.62898270000005,
+      "answer": "تقع وظيفة Surgical Physician Assistant في مدينة الرياض.",
+      "citation_valid": false,
+      "field_checks_passed": false,
+      "automatic_pass": false,
+      "error": "Inconsistent citations",
+      "language_ok": false,
+      "references": [
+        1
+      ]
+    },
+    {
+      "case": "remote_work",
+      "query": "هل وظيفة اخصائي نطق وتخاطب عن بعد أم بالموقع؟",
+      "expected": "عن بعد",
+      "no_match_case": false,
+      "job_id": "d4b52151-87a8-46d2-96ef-c04f4aa20db1",
+      "title": "اخصائي نطق وتخاطب",
+      "source_url": "https://sabbar.com/ar/jobs/r-%D8%A7%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D9%86%D8%B7%D9%82-%D9%88%D8%AA%D8%AE%D8%A7%D8%B7%D8%A8/id-d4b52151-87a8-46d2-96ef-c04f4aa20db1",
+      "context": "[{\"reference\": 1, \"title\": \"اخصائي نطق وتخاطب\", \"company\": \"human medical\", \"location\": \"السعودية\", \"employment_type\": \"دوام جزئي\", \"workplace\": \"عن بُعد\", \"salary_amount\": 2000.0, \"salary_currency\": \"SAR\", \"salary_unit\": \"month\", \"salary_display\": \"2,000 ريال سعودي · شهريًا\", \"experience\": \"لا تتطلب خبرة\", \"requirements\": [\"للسعوديين فقط\", \"لا تتطلب خبرة\"], \"date_posted\": \"2026-11-22\", \"valid_through\": \"2027-01-21T00:00:00+03:00\", \"matched_excerpt\": \"عمل عن بعد - عمل جزئي\\nوجود رخصة من هيئة التخصصات الصحيه\", \"description\": \"عمل عن بعد - عمل جزئي\\nوجود رخصة من هيئة التخصصات الصحيه\"}]",
+      "raw_response": "{\"answer\": \"وظيفة اخصائي نطق وتخاطب عن بعد\", \"references\": [1]}",
+      "seconds": 10.44840110000041,
+      "answer": "وظيفة اخصائي نطق وتخاطب عن بعد",
+      "citation_valid": false,
+      "field_checks_passed": false,
+      "automatic_pass": false,
+      "error": "Inconsistent citations",
+      "language_ok": false,
+      "references": [
+        1
+      ]
+    },
+    {
+      "case": "employment_type",
+      "query": "هل وظيفة اخصائي نطق وتخاطب بدوام كامل أم جزئي؟",
+      "expected": "دوام جزئي",
+      "no_match_case": false,
+      "job_id": "d4b52151-87a8-46d2-96ef-c04f4aa20db1",
+      "title": "اخصائي نطق وتخاطب",
+      "source_url": "https://sabbar.com/ar/jobs/r-%D8%A7%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D9%86%D8%B7%D9%82-%D9%88%D8%AA%D8%AE%D8%A7%D8%B7%D8%A8/id-d4b52151-87a8-46d2-96ef-c04f4aa20db1",
+      "context": "[{\"reference\": 1, \"title\": \"اخصائي نطق وتخاطب\", \"company\": \"human medical\", \"location\": \"السعودية\", \"employment_type\": \"دوام جزئي\", \"workplace\": \"عن بُعد\", \"salary_amount\": 2000.0, \"salary_currency\": \"SAR\", \"salary_unit\": \"month\", \"salary_display\": \"2,000 ريال سعودي · شهريًا\", \"experience\": \"لا تتطلب خبرة\", \"requirements\": [\"للسعوديين فقط\", \"لا تتطلب خبرة\"], \"date_posted\": \"2026-11-22\", \"valid_through\": \"2027-01-21T00:00:00+03:00\", \"matched_excerpt\": \"عمل عن بعد - عمل جزئي\\nوجود رخصة من هيئة التخصصات الصحيه\", \"description\": \"عمل عن بعد - عمل جزئي\\nوجود رخصة من هيئة التخصصات الصحيه\"}]",
+      "raw_response": "{\"answer\": \"وظيفة اخصائي نطق وتخاطب بدوام جزئي.\", \"references\": [1]}",
+      "seconds": 10.844493000000057,
+      "answer": "وظيفة اخصائي نطق وتخاطب بدوام جزئي.",
+      "citation_valid": false,
+      "field_checks_passed": false,
+      "automatic_pass": false,
+      "error": "Inconsistent citations",
+      "language_ok": false,
+      "references": [
+        1
+      ]
+    },
+    {
+      "case": "monthly_salary",
+      "query": "ما الراتب المعلن لوظيفة مهندس كهربائي؟ اذكر المبلغ والعملة والفترة.",
+      "expected": "8,000 ريال سعودي · شهريًا",
+      "no_match_case": false,
+      "job_id": "de3dceb5-4b4c-4630-aaed-e64f914e2c08",
+      "title": "مهندس كهربائي",
+      "source_url": "https://sabbar.com/ar/jobs/c-%D9%85%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D8%B1%D9%85%D8%A9-r-%D9%85%D9%87%D9%86%D8%AF%D8%B3-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A/id-de3dceb5-4b4c-4630-aaed-e64f914e2c08",
+      "context": "[{\"reference\": 1, \"title\": \"مهندس كهربائي\", \"company\": \"شركة عبدالله عبدالكريم العثيم المتحدة\", \"location\": \"مكة المكرمة\", \"employment_type\": \"دوام كامل\", \"workplace\": \"بالموقع\", \"salary_amount\": 8000.0, \"salary_currency\": \"SAR\", \"salary_unit\": \"month\", \"salary_display\": \"8,000 ريال سعودي · شهريًا\", \"experience\": \"لا تتطلب خبرة\", \"requirements\": [\"للسعوديين فقط\", \"لا تتطلب خبرة\"], \"date_posted\": \"2026-12-02\", \"valid_through\": \"2026-12-30T00:00:00+03:00\", \"matched_excerpt\": \"نبذة عن مهندس كهربائي\\nتبحث شركة عبدالله عبدالكريم العثيم المتحدة عن مهندس كهربائي للانضمام إلى فريقها في مكة المكرمة. يركز هذا الدور بدوام كامل على إعداد التصاميم والمخططات الكهربائية ومتابعة التنفيذ، بالإضافة إلى تشخيص الأعطال وإعداد برامج الصيانة.\\nالمهام والمسؤوليات الرئيسية\\nإعداد التصاميم والمخططات الكهربائية لمشاريع وأعمال الهندسة الكهربائية، ومتابعة مراحل التنفيذ.\\nتطوير مخططات ومواصفات لخطوط شبكات النقل والتوزيع الكهربائية، وتحديد مساراتها بدقة.\\nإعداد برامج تشغيل الأنظمة والمعدات الكهربائية بما يتوافق مع متطلبات العمل التشغيلية.\\nتشخيص أعطال الأجهزة والمعدات الكهربائية، ومتابعة إجراءات الإصلاح والصيانة اللازمة.\\nإعداد برامج الصيانة الوقائية للأجهزة والمعدات والشبكات الكهربائية، بناءً على توصيات الشركات المصنعة والتعليمات الفنية.\", \"description\": \"نبذة عن مهندس كهربائي\\nتبحث شركة عبدالله عبدالكريم العثيم المتحدة عن مهندس كهربائي للانضمام إلى فريقها في مكة المكرمة. يركز هذا الدور بدوام كامل على إعداد التصاميم والمخططات الكهربائية ومتابعة التنفيذ، بالإضافة إلى تشخيص الأعطال وإعداد برامج الصيانة.\\nالمهام والمسؤوليات الرئيسية\\nإعداد التصاميم والمخططات الكهربائية لمشاريع وأعمال الهندسة الكهربائية، ومتابعة مراحل التنفيذ.\\nتطوير مخططات ومواصفات لخطوط شبكات النقل والتوزيع الكهربائية، وتحديد مساراتها بدقة.\\nإعداد برامج تشغيل الأنظمة والمعدات الكهربائية بما يتوافق مع متطلبات العمل التشغيلية.\\nتشخيص أعطال الأجهزة والمعدات الكهربائية، ومتابعة إجراءات الإصلاح والصيانة اللازمة.\\nإعداد برامج الصيانة الوقائية للأجهزة والمعدات والشبكات الكهربائية، بناءً على توصيات الشركات المصنعة والتعليمات الفنية.\\nتطوير أساليب وإجراءات العمل بشكل مستمر، ومواكبة أحدث التطورات التقنية في المجال.\\nإعداد الوثائق والتقارير المتخصصة بالأعمال والمشروعات الهندسية، وتوضيح نسب تقدمها، وحفظها في قاعدة البيانات المعتمدة وفقاً للسياسات والإجراءات.\\nالمؤهلات والخبرات\\nخبرة تتراوح من 0 إلى 1 سنة في مجال الهندسة الكهربائية.\\nالقدرة على إعداد التصاميم والمخططات الكهربائية.\\nمعرفة جيدة ببرامج تشغيل الأنظمة والمعدات الكهربائية.\\nالقدرة على تشخيص الأعطال ومتابعة إجراءات الإصلاح.\\nبيئة العمل\\nهذا الدور هو وظيفة بدوام كامل ومقرها في مدينة مكة المكرمة، المملكة العربية السعودية.\\nملخص الدور\\nيتولى المهندس الكهربائي مسؤولية شاملة تشمل التصميم، التنفيذ، التشغيل، والصيانة للمشاريع والأنظمة الكهربائية. كما يساهم في تطوير الإجراءات وإعداد التقارير الفنية المتخصصة.\"}]",
+      "raw_response": "{\"answer\": \"يعلن الراتب المعلَن لوظيفة مهندس كهربائي بsalary_amount: 8000.0 SAR [سعوديّة] [سَنَة]\", \"references\": [1]}",
+      "seconds": 30.75255109999989,
+      "answer": "يعلن الراتب المعلَن لوظيفة مهندس كهربائي بsalary_amount: 8000.0 SAR [سعوديّة] [سَنَة]",
+      "citation_valid": false,
+      "field_checks_passed": false,
+      "automatic_pass": false,
+      "error": "Inconsistent citations",
+      "language_ok": false,
+      "references": [
+        1
+      ]
+    },
+    {
+      "case": "daily_salary",
+      "query": "ما الراتب المعلن لوظيفة استشاري مبيعات؟ اذكر المبلغ والعملة والفترة.",
+      "expected": "150 ريال سعودي · يوميًا",
+      "no_match_case": false,
+      "job_id": "44904914-7f52-46ed-803c-9d11709c5136",
+      "title": "استشاري مبيعات",
+      "source_url": "https://sabbar.com/ar/jobs/c-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81-r-%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA/id-44904914-7f52-46ed-803c-9d11709c5136",
+      "context": "[{\"reference\": 1, \"title\": \"استشاري مبيعات\", \"company\": \"سيار للتجارة\", \"location\": \"الأحساء، الخرج، المبرز، بريدة، جدة، الخبر، المدينة المنورة، نجران، الرياض، الطائف، عنيزة\", \"employment_type\": \"دوام جزئي\", \"workplace\": \"بالموقع\", \"salary_amount\": 150.0, \"salary_currency\": \"SAR\", \"salary_unit\": \"day\", \"salary_display\": \"150 ريال سعودي · يوميًا\", \"experience\": \"تتطلب ٢-٥ سنوات خبرة\", \"requirements\": [\"للسعوديين فقط\", \"التسجيل في التأمينات الاجتماعية\", \"تتطلب ٢-٥ سنوات خبرة\"], \"date_posted\": \"2026-09-27\", \"valid_through\": \"2027-02-20T00:00:00+03:00\", \"matched_excerpt\": \"نبحث عن استشاري مبيعات متحمس للانضمام إلى فريقنا والمساهمة في تحقيق أهداف النمو. ستقوم بتطوير وتنفيذ استراتيجيات المبيعات المبتكرة، وبناء علاقات قوية مع العملاء، وتحقيق أهداف المبيعات المحددة. إذا كنت تمتلك مهارات تواصل ممتازة، وقدرة على الإقناع، وشغفاً بتحقيق النجاح، فنحن ندعوك للتقديم.\\n* تحديد فرص المبيعات الجديدة وتطوير خطط عمل فعالة.\\n* تقديم عروض تقديمية مقنعة للمنتجات أو الخدمات.\\n* متابعة العملاء المحتملين والحاليين لضمان رضاهم.\\n* تحقيق أهداف المبيعات الشهرية والربع سنوية.\\n* العمل عن كثب مع فرق التسويق والإنتاج لضمان تجربة عملاء سلسة.\", \"description\": \"نبحث عن استشاري مبيعات متحمس للانضمام إلى فريقنا والمساهمة في تحقيق أهداف النمو. ستقوم بتطوير وتنفيذ استراتيجيات المبيعات المبتكرة، وبناء علاقات قوية مع العملاء، وتحقيق أهداف المبيعات المحددة. إذا كنت تمتلك مهارات تواصل ممتازة، وقدرة على الإقناع، وشغفاً بتحقيق النجاح، فنحن ندعوك للتقديم.\\n* تحديد فرص المبيعات الجديدة وتطوير خطط عمل فعالة.\\n* تقديم عروض تقديمية مقنعة للمنتجات أو الخدمات.\\n* متابعة العملاء المحتملين والحاليين لضمان رضاهم.\\n* تحقيق أهداف المبيعات الشهرية والربع سنوية.\\n* العمل عن كثب مع فرق التسويق والإنتاج لضمان تجربة عملاء سلسة.\"}]",
+      "raw_response": "{\"answer\": \"[1]\", \"references\": [1]}",
+      "seconds": 19.045200099999875,
+      "answer": "[1]",
+      "citation_valid": false,
+      "field_checks_passed": false,
+      "automatic_pass": false,
+      "error": "Original job title not preserved",
+      "language_ok": false,
+      "references": [
+        1
+      ]
+    },
+    {
+      "case": "missing_salary",
+      "query": "هل توجد قيمة رقمية للراتب في بيانات الراتب المنظمة لإعلان Cyber Security Engineer؟",
+      "expected": "قيمة الراتب غير مذكورة في الحقل المنظم؛ لا تخترع مبلغًا.",
+      "no_match_case": false,
+      "job_id": "afd9f6d4-1739-4134-a879-bd6c28677c1c",
+      "title": "Cyber Security Engineer",
+      "source_url": "https://sabbar.com/ar/jobs/c-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-r-Cyber-Security-Engineer/id-afd9f6d4-1739-4134-a879-bd6c28677c1c",
+      "context": "[{\"reference\": 1, \"title\": \"Cyber Security Engineer\", \"company\": \"Vrinda Global\", \"location\": \"الرياض\", \"employment_type\": \"دوام كامل\", \"workplace\": \"عن بُعد\", \"salary_amount\": null, \"salary_currency\": null, \"salary_unit\": null, \"salary_display\": \"غير مذكور\", \"experience\": \"تتطلب اكثر من ١٠ سنوات خبرة\", \"requirements\": [\"تتطلب اكثر من ١٠ سنوات خبرة\"], \"date_posted\": \"2026-12-19\", \"valid_through\": \"2027-01-17T00:00:00+03:00\", \"matched_excerpt\": \"About the Role\\nVrinda Global is seeking a qualified Cyber Security Engineer for a full-time position based in Riyadh, Saudi Arabia. This role requires 5 to 10 years of hands-on cybersecurity experience to support and secure complex digital infrastructures across designated operational time zones.\\nCore Responsibilities\\nThe Cyber Security Engineer will actively monitor, analyze, and defend systems against evolving security threats. Daily responsibilities include executing security operations, conducting threat hunting, managing incidents, and overseeing comprehensive vulnerability assessments across the organization.\\nKey Technical Duties\\nOperate and maintain SIEM, SOAR, EDR, XDR, and WAF security tools\\nManage cloud security measures across Microsoft 365, Defender XDR, Sentinel, and Entra ID\", \"description\": \"About the Role\\nVrinda Global is seeking a qualified Cyber Security Engineer for a full-time position based in Riyadh, Saudi Arabia. This role requires 5 to 10 years of hands-on cybersecurity experience to support and secure complex digital infrastructures across designated operational time zones.\\nCore Responsibilities\\nThe Cyber Security Engineer will actively monitor, analyze, and defend systems against evolving security threats. Daily responsibilities include executing security operations, conducting threat hunting, managing incidents, and overseeing comprehensive vulnerability assessments across the organization.\\nKey Technical Duties\\nOperate and maintain SIEM, SOAR, EDR, XDR, and WAF security tools\\nManage cloud security measures across Microsoft 365, Defender XDR, Sentinel, and Entra ID\\nExecute vulnerability assessments, penetration testing (VAPT), and structured vulnerability remediation\\nAddress security risks related to emerging AI, GenAI, and LLM technologies\\nQualifications and Requirements\\nMinimum of 5+ years of dedicated, hands-on cybersecurity experience\\nStrong expertise in Network Security, Identity and Access Management (IAM), and Zero Trust frameworks\\nFamiliarity with regulatory standards and frameworks including ISO 27001, NIST CSF, CIS Controls, and Saudi NCA ECC\\nPossession of relevant industry certifications such as CEH, Security+, CySA+, SC-200, CISSP, or equivalent credentials\\nWork Environment and Schedule\\nThis is a full-time role operating out of Riyadh. Candidates must be available to work across the APAC, Americas, or US region time zones as required by operational schedules and team coordination needs.\\nApplication Information\\nQualified professionals meeting the specified experience and certification requirements are invited to submit their applicatio\"}]",
+      "raw_response": "{\"answer\": \"لا توجد قيمة رقمية للراتب في بيانات الراتب المنظمة لإعلان Cyber Security Engineer.\", \"references\": [1]}",
+      "seconds": 22.02969519999988,
+      "answer": "لا توجد قيمة رقمية للراتب في بيانات الراتب المنظمة لإعلان Cyber Security Engineer.",
+      "citation_valid": false,
+      "field_checks_passed": false,
+      "automatic_pass": false,
+      "error": "Inconsistent citations",
+      "language_ok": false,
+      "references": [
+        1
+      ]
+    },
+    {
+      "case": "no_experience",
+      "query": "هل يشترط إعلان اخصائي نطق وتخاطب وجود خبرة سابقة؟",
+      "expected": "لا تتطلب خبرة",
+      "no_match_case": false,
+      "job_id": "d4b52151-87a8-46d2-96ef-c04f4aa20db1",
+      "title": "اخصائي نطق وتخاطب",
+      "source_url": "https://sabbar.com/ar/jobs/r-%D8%A7%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D9%86%D8%B7%D9%82-%D9%88%D8%AA%D8%AE%D8%A7%D8%B7%D8%A8/id-d4b52151-87a8-46d2-96ef-c04f4aa20db1",
+      "context": "[{\"reference\": 1, \"title\": \"اخصائي نطق وتخاطب\", \"company\": \"human medical\", \"location\": \"السعودية\", \"employment_type\": \"دوام جزئي\", \"workplace\": \"عن بُعد\", \"salary_amount\": 2000.0, \"salary_currency\": \"SAR\", \"salary_unit\": \"month\", \"salary_display\": \"2,000 ريال سعودي · شهريًا\", \"experience\": \"لا تتطلب خبرة\", \"requirements\": [\"للسعوديين فقط\", \"لا تتطلب خبرة\"], \"date_posted\": \"2026-11-22\", \"valid_through\": \"2027-01-21T00:00:00+03:00\", \"matched_excerpt\": \"عمل عن بعد - عمل جزئي\\nوجود رخصة من هيئة التخصصات الصحيه\", \"description\": \"عمل عن بعد - عمل جزئي\\nوجود رخصة من هيئة التخصصات الصحيه\"}]",
+      "raw_response": "{\"answer\": \"لا، الإعلان لا يشترط وجود خبرة سابقة للوظيفة. يتم توضيح ذلك في شروط العمل التي لا تتطلب خبرة.\", \"references\": [1]}",
+      "seconds": 13.023196499999813,
+      "answer": "لا، الإعلان لا يشترط وجود خبرة سابقة للوظيفة. يتم توضيح ذلك في شروط العمل التي لا تتطلب خبرة.",
+      "citation_valid": false,
+      "field_checks_passed": false,
+      "automatic_pass": false,
+      "error": "Inconsistent citations",
+      "language_ok": false,
+      "references": [
+        1
+      ]
+    },
+    {
+      "case": "explicit_eligibility",
+      "query": "هل إعلان اخصائي نطق وتخاطب مخصص للسعوديين فقط؟",
+      "expected": "للسعوديين فقط",
+      "no_match_case": false,
+      "job_id": "d4b52151-87a8-46d2-96ef-c04f4aa20db1",
+      "title": "اخصائي نطق وتخاطب",
+      "source_url": "https://sabbar.com/ar/jobs/r-%D8%A7%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D9%86%D8%B7%D9%82-%D9%88%D8%AA%D8%AE%D8%A7%D8%B7%D8%A8/id-d4b52151-87a8-46d2-96ef-c04f4aa20db1",
+      "context": "[{\"reference\": 1, \"title\": \"اخصائي نطق وتخاطب\", \"company\": \"human medical\", \"location\": \"السعودية\", \"employment_type\": \"دوام جزئي\", \"workplace\": \"عن بُعد\", \"salary_amount\": 2000.0, \"salary_currency\": \"SAR\", \"salary_unit\": \"month\", \"salary_display\": \"2,000 ريال سعودي · شهريًا\", \"experience\": \"لا تتطلب خبرة\", \"requirements\": [\"للسعوديين فقط\", \"لا تتطلب خبرة\"], \"date_posted\": \"2026-11-22\", \"valid_through\": \"2027-01-21T00:00:00+03:00\", \"matched_excerpt\": \"عمل عن بعد - عمل جزئي\\nوجود رخصة من هيئة التخصصات الصحيه\", \"description\": \"عمل عن بعد - عمل جزئي\\nوجود رخصة من هيئة التخصصات الصحيه\"}]",
+      "raw_response": "{\"answer\": \"نعم، الإعلان مخصص للسعوديين فقط وليست هناك توقعات بخبرة مسبقة.\", \"references\": [1]}",
+      "seconds": 11.981103600000097,
+      "answer": "نعم، الإعلان مخصص للسعوديين فقط وليست هناك توقعات بخبرة مسبقة.",
+      "citation_valid": false,
+      "field_checks_passed": false,
+      "automatic_pass": false,
+      "error": "Inconsistent citations",
+      "language_ok": false,
+      "references": [
+        1
+      ]
+    },
+    {
+      "case": "unanswerable_from_context",
+      "query": "هل يوجد في البيانات المقدمة إعلان لوظيفة رائد فضاء؟",
+      "expected": "لا توجد وظيفة رائد فضاء في السجل المعروض.",
+      "no_match_case": true,
+      "job_id": "9ce19b85-6172-412f-9437-9ed13f2c11c1",
+      "title": "Surgical Physician Assistant",
+      "source_url": "https://sabbar.com/ar/jobs/c-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-r-Surgical-Physician-Assistant/id-9ce19b85-6172-412f-9437-9ed13f2c11c1",
+      "context": "[{\"reference\": 1, \"title\": \"Surgical Physician Assistant\", \"company\": \"NOYA Clinics\", \"location\": \"الرياض\", \"employment_type\": \"دوام كامل\", \"workplace\": \"بالموقع\", \"salary_amount\": null, \"salary_currency\": null, \"salary_unit\": null, \"salary_display\": \"غير مذكور\", \"experience\": \"تتطلب ٥-١٠ سنوات خبرة\", \"requirements\": [\"تتطلب ٥-١٠ سنوات خبرة\"], \"date_posted\": \"2026-12-22\", \"valid_through\": \"2027-01-20T00:00:00+03:00\", \"matched_excerpt\": \"About the Role\\nNOYA Clinics in Riyadh, Saudi Arabia is seeking a Surgical Physician Assistant for a full-time position. In this 5-10 years of experience required role, you will be responsible for providing medical and surgical support to surgeons and consultants during operations and procedures, ensuring patient safety and high-quality medical services in accordance with approved standards.\\nResponsibilities\\nAssist surgeons and consultants during surgical operations and procedures within the scope of professional qualifications and privileges.\\nPrepare patients for surgical procedures and ensure all required medical assessments and investigations are completed.\\nReview patients' medical histories and confirm their readiness for surgical procedures.\", \"description\": \"About the Role\\nNOYA Clinics in Riyadh, Saudi Arabia is seeking a Surgical Physician Assistant for a full-time position. In this 5-10 years of experience required role, you will be responsible for providing medical and surgical support to surgeons and consultants during operations and procedures, ensuring patient safety and high-quality medical services in accordance with approved standards.\\nResponsibilities\\nAssist surgeons and consultants during surgical operations and procedures within the scope of professional qualifications and privileges.\\nPrepare patients for surgical procedures and ensure all required medical assessments and investigations are completed.\\nReview patients' medical histories and confirm their readiness for surgical procedures.\\nAssist in preparing the operating room, surgical instruments, and required medical supplies.\\nProvide surgical assistance during operations under the supervision of the responsible surgeon.\\nMonitor patients' medical conditions during and after surgical procedures.\\nParticipate in providing post-operative care and monitoring patient recovery.\\nMaintain accurate medical records and document all relevant procedures and interventions.\\nComply with infection control, sterilization, and patient safety policies.\\nCoordinate with anesthesiologists, nursing staff, and other healthcare professionals.\\nRespond to medical emergencies within the scope of professional qualifications and clinical privileges.\\nComply with the facility's approved medical policies and procedures.\\nQualifications and Requirements\\nBachelor's Degree in Medicine and Surgery (MBBS).\\nValid professional classification and registration with the Saudi Commission for Health Specialties (SCFHS).\\nValid license to practice in Saudi Arabia.\\nPrevious experience in surgical practice or \"}]",
+      "raw_response": "{\"answer\": \"لا يوجد في البيانات المقدمة إعلان لوظيفة رائد فضاء.\", \"references\": []}",
+      "seconds": 19.777956899999936,
+      "answer": "لا يوجد في البيانات المقدمة إعلان لوظيفة رائد فضاء.",
+      "citation_valid": true,
+      "field_checks_passed": true,
+      "automatic_pass": true,
+      "error": null,
+      "language_ok": true,
+      "references": []
+    }
+  ]
+}

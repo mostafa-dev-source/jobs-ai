@@ -1,0 +1,811 @@
+{
+  "model_loading_seconds": 30.742046299999856,
+  "jobs": 199,
+  "retrieval": [
+    {
+      "query": "Surgical Physician Assistant",
+      "role": "surgical physician assistant",
+      "candidate_k": 20,
+      "expected_title": "Surgical Physician Assistant",
+      "known_target_ids": [
+        "9ce19b85-6172-412f-9437-9ed13f2c11c1"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 12.155047599999762,
+      "embedding_seconds": 0.053567500000099244,
+      "faiss_seconds": 0.0031353999997918436,
+      "reranking_seconds": 12.092136599999776,
+      "results": [
+        {
+          "job_id": "9ce19b85-6172-412f-9437-9ed13f2c11c1",
+          "title": "Surgical Physician Assistant",
+          "city": "الرياض",
+          "rerank_score": 0.9947286248207092
+        }
+      ]
+    },
+    {
+      "query": "Cyber Security Engineer",
+      "role": "cyber security engineer",
+      "candidate_k": 20,
+      "expected_title": "Cyber Security Engineer",
+      "known_target_ids": [
+        "afd9f6d4-1739-4134-a879-bd6c28677c1c"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 14.688731899999766,
+      "embedding_seconds": 0.060448100000030536,
+      "faiss_seconds": 0.00032190000001719454,
+      "reranking_seconds": 14.620581599999696,
+      "results": [
+        {
+          "job_id": "afd9f6d4-1739-4134-a879-bd6c28677c1c",
+          "title": "Cyber Security Engineer",
+          "city": "الرياض",
+          "rerank_score": 0.9986070990562439
+        },
+        {
+          "job_id": "d1b05fa9-cf26-45a0-b930-73a3396826e2",
+          "title": "Process Controls Engineer Cyber Coordination",
+          "city": "ضبا",
+          "rerank_score": 0.701682448387146
+        },
+        {
+          "job_id": "22dd5a0b-0a08-4dcf-81d1-bbfa83af77c5",
+          "title": "Cyber Security Manager",
+          "city": "جدة",
+          "rerank_score": 0.6225612163543701
+        }
+      ]
+    },
+    {
+      "query": "Lead Full Stack Developer",
+      "role": "lead full stack developer",
+      "candidate_k": 20,
+      "expected_title": "Lead Full Stack Developer",
+      "known_target_ids": [
+        "74b8cac7-2520-4d2f-aaf8-f2ce6c98c689"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 12.912299000000075,
+      "embedding_seconds": 0.09502119999979186,
+      "faiss_seconds": 0.0005604999996648985,
+      "reranking_seconds": 12.805088799999794,
+      "results": [
+        {
+          "job_id": "74b8cac7-2520-4d2f-aaf8-f2ce6c98c689",
+          "title": "Lead Full Stack Developer",
+          "city": "الرياض",
+          "rerank_score": 0.9992688298225403
+        }
+      ]
+    },
+    {
+      "query": "BI Developer Incorta",
+      "role": "bi developer incorta",
+      "candidate_k": 20,
+      "expected_title": "BI Developer Incorta",
+      "known_target_ids": [
+        "3f722e5e-aada-4330-80f6-309da9062595"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 13.182670700000017,
+      "embedding_seconds": 0.05418680000002496,
+      "faiss_seconds": 0.0003080999999838241,
+      "reranking_seconds": 13.121091399999841,
+      "results": [
+        {
+          "job_id": "3f722e5e-aada-4330-80f6-309da9062595",
+          "title": "BI Developer Incorta",
+          "city": "الرياض",
+          "rerank_score": 0.9889395833015442
+        }
+      ]
+    },
+    {
+      "query": "DevOps & Automation Developer",
+      "role": "devops automation developer",
+      "candidate_k": 20,
+      "expected_title": "DevOps & Automation Developer",
+      "known_target_ids": [
+        "8863bbd8-670a-4cba-a6df-97acd5a29fe0"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 13.170839500000056,
+      "embedding_seconds": 0.0801776999996946,
+      "faiss_seconds": 0.0005177000002731802,
+      "reranking_seconds": 13.080812199999855,
+      "results": [
+        {
+          "job_id": "8863bbd8-670a-4cba-a6df-97acd5a29fe0",
+          "title": "DevOps & Automation Developer",
+          "city": null,
+          "rerank_score": 0.9742403626441956
+        }
+      ]
+    },
+    {
+      "query": "مهندس معماري",
+      "role": "مهندس معماري",
+      "candidate_k": 20,
+      "expected_title": "مهندس معماري",
+      "known_target_ids": [
+        "bb438b06-16ab-4792-ab01-21684e3a91cb",
+        "dd41a0e8-f139-4272-b56c-137adb56f7a4",
+        "f1901f62-2014-4346-9ba8-761f9752e548"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 14.337832000000162,
+      "embedding_seconds": 0.05187470000009853,
+      "faiss_seconds": 0.0002684999999473803,
+      "reranking_seconds": 14.279178100000081,
+      "results": [
+        {
+          "job_id": "bb438b06-16ab-4792-ab01-21684e3a91cb",
+          "title": "مهندس معماري",
+          "city": "الرياض",
+          "rerank_score": 0.9984702467918396
+        },
+        {
+          "job_id": "dd41a0e8-f139-4272-b56c-137adb56f7a4",
+          "title": "مهندس معماري",
+          "city": "الرياض",
+          "rerank_score": 0.9981108903884888
+        },
+        {
+          "job_id": "f1901f62-2014-4346-9ba8-761f9752e548",
+          "title": "مهندس معماري",
+          "city": "الرياض",
+          "rerank_score": 0.9949877262115479
+        },
+        {
+          "job_id": "31798b7c-a1a9-4b0e-b8f8-d2397b1cd886",
+          "title": "مهندس مدني",
+          "city": "الدمام",
+          "rerank_score": 0.6120075583457947
+        },
+        {
+          "job_id": "7f8cf8fd-5865-44dd-b5d3-c5a2144994d1",
+          "title": "مهندس مدني",
+          "city": "الرياض",
+          "rerank_score": 0.3610489070415497
+        }
+      ]
+    },
+    {
+      "query": "مبرمج تطبيقات",
+      "role": "مبرمج تطبيقات",
+      "candidate_k": 20,
+      "expected_title": "مبرمج تطبيقات",
+      "known_target_ids": [
+        "42461d53-fb66-4e16-b613-69d25cd1999d"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 17.07575739999993,
+      "embedding_seconds": 0.07271899999977904,
+      "faiss_seconds": 0.00036940000018148567,
+      "reranking_seconds": 16.994293000000198,
+      "results": [
+        {
+          "job_id": "42461d53-fb66-4e16-b613-69d25cd1999d",
+          "title": "مبرمج تطبيقات",
+          "city": "المدينة المنورة",
+          "rerank_score": 0.9898528456687927
+        }
+      ]
+    },
+    {
+      "query": "فني أجهزة طبية",
+      "role": "فني اجهزة طبية",
+      "candidate_k": 20,
+      "expected_title": "فني أجهزة طبية",
+      "known_target_ids": [
+        "0f9e1dcb-39a6-48a8-bc8e-416f73db0c96",
+        "d03a3f21-c28d-4770-bd3a-45be8d6e55cc"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 14.208724999999959,
+      "embedding_seconds": 0.06794570000010935,
+      "faiss_seconds": 0.00037119999979040585,
+      "reranking_seconds": 14.13296420000006,
+      "results": [
+        {
+          "job_id": "0f9e1dcb-39a6-48a8-bc8e-416f73db0c96",
+          "title": "فني أجهزة طبية",
+          "city": "القطيف",
+          "rerank_score": 0.999911904335022
+        },
+        {
+          "job_id": "d03a3f21-c28d-4770-bd3a-45be8d6e55cc",
+          "title": "فني أجهزة طبية",
+          "city": "مكة المكرمة",
+          "rerank_score": 0.9994630217552185
+        },
+        {
+          "job_id": "fcec0641-1b03-414b-b7af-97746a350450",
+          "title": "فني تعقيم",
+          "city": "راس تنورة",
+          "rerank_score": 0.1783328354358673
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة مساعد طبيب جراحي",
+      "role": "مساعد طبيب جراحي",
+      "candidate_k": 20,
+      "expected_title": "Surgical Physician Assistant",
+      "known_target_ids": [
+        "9ce19b85-6172-412f-9437-9ed13f2c11c1"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 14.652429700000084,
+      "embedding_seconds": 0.12284339999996519,
+      "faiss_seconds": 0.0006036999998286774,
+      "reranking_seconds": 14.518974099999923,
+      "results": [
+        {
+          "job_id": "9ce19b85-6172-412f-9437-9ed13f2c11c1",
+          "title": "Surgical Physician Assistant",
+          "city": "الرياض",
+          "rerank_score": 0.9756366610527039
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة مهندس أمن سيبراني في الرياض",
+      "role": "مهندس امن سيبراني",
+      "candidate_k": 20,
+      "expected_title": "Cyber Security Engineer",
+      "known_target_ids": [
+        "afd9f6d4-1739-4134-a879-bd6c28677c1c"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 13.51271719999977,
+      "embedding_seconds": 0.0611866999997801,
+      "faiss_seconds": 0.0003455000000940345,
+      "reranking_seconds": 13.442088100000092,
+      "results": [
+        {
+          "job_id": "afd9f6d4-1739-4134-a879-bd6c28677c1c",
+          "title": "Cyber Security Engineer",
+          "city": "الرياض",
+          "rerank_score": 0.8046475052833557
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة مطور ويب متكامل في الرياض",
+      "role": "مطور ويب متكامل",
+      "candidate_k": 20,
+      "expected_title": "Lead Full Stack Developer",
+      "known_target_ids": [
+        "74b8cac7-2520-4d2f-aaf8-f2ce6c98c689"
+      ],
+      "hit": false,
+      "reciprocal_rank": 0.0,
+      "no_match_correct": null,
+      "seconds": 13.708094300000084,
+      "embedding_seconds": 0.05589300000019648,
+      "faiss_seconds": 0.0002466999999342079,
+      "reranking_seconds": 13.64559489999965,
+      "results": []
+    },
+    {
+      "query": "أبحث عن وظيفة مطور ذكاء أعمال",
+      "role": "مطور ذكاء اعمال",
+      "candidate_k": 20,
+      "expected_title": "BI Developer Incorta",
+      "known_target_ids": [
+        "3f722e5e-aada-4330-80f6-309da9062595"
+      ],
+      "hit": false,
+      "reciprocal_rank": 0.0,
+      "no_match_correct": null,
+      "seconds": 16.222375100000136,
+      "embedding_seconds": 0.06304509999972652,
+      "faiss_seconds": 0.0004307999997763545,
+      "reranking_seconds": 16.149430400000256,
+      "results": []
+    },
+    {
+      "query": "أبحث عن وظيفة مطور أنظمة الأتمتة وDevOps",
+      "role": "مطور انظمة الاتمتة وdevops",
+      "candidate_k": 20,
+      "expected_title": "DevOps & Automation Developer",
+      "known_target_ids": [
+        "8863bbd8-670a-4cba-a6df-97acd5a29fe0"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 15.319166200000382,
+      "embedding_seconds": 0.06300310000005993,
+      "faiss_seconds": 0.00027670000008583884,
+      "reranking_seconds": 15.247080300000107,
+      "results": [
+        {
+          "job_id": "8863bbd8-670a-4cba-a6df-97acd5a29fe0",
+          "title": "DevOps & Automation Developer",
+          "city": null,
+          "rerank_score": 0.35397395491600037
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة مدير حسابات العملاء في جدة",
+      "role": "مدير حسابات العملاء",
+      "candidate_k": 20,
+      "expected_title": "Account Manager",
+      "known_target_ids": [
+        "39b98a6e-4fa6-4d4e-9c8c-23df58e0e5de"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 16.17294989999982,
+      "embedding_seconds": 0.05804989999978716,
+      "faiss_seconds": 0.00024830000029396615,
+      "reranking_seconds": 16.108461799999986,
+      "results": [
+        {
+          "job_id": "39b98a6e-4fa6-4d4e-9c8c-23df58e0e5de",
+          "title": "Account Manager",
+          "city": "جدة",
+          "rerank_score": 0.8753641247749329
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة مشرف موارد بشرية في جدة",
+      "role": "مشرف موارد بشرية",
+      "candidate_k": 20,
+      "expected_title": "HR Supervisor",
+      "known_target_ids": [
+        "885697df-fbac-4bcf-a556-07892d155f90"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 13.672579099999894,
+      "embedding_seconds": 0.05525980000038544,
+      "faiss_seconds": 0.000435399999787478,
+      "reranking_seconds": 13.609360699999797,
+      "results": [
+        {
+          "job_id": "885697df-fbac-4bcf-a556-07892d155f90",
+          "title": "HR Supervisor",
+          "city": "جدة",
+          "rerank_score": 0.2715584933757782
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة مشرف أمن",
+      "role": "مشرف امن",
+      "candidate_k": 20,
+      "expected_title": "Security Supervisor",
+      "known_target_ids": [
+        "7a8aa83f-a9f3-492f-a13b-656802ba5ab8"
+      ],
+      "hit": false,
+      "reciprocal_rank": 0.0,
+      "no_match_correct": null,
+      "seconds": 15.360678900000039,
+      "embedding_seconds": 0.06418449999955556,
+      "faiss_seconds": 0.0002749000000221713,
+      "reranking_seconds": 15.289869400000043,
+      "results": [
+        {
+          "job_id": "deef257b-f1dd-473e-a2a0-9858479257c0",
+          "title": "مشرف صحة وسلامة مهنية",
+          "city": "بريدة",
+          "rerank_score": 0.5803686380386353
+        },
+        {
+          "job_id": "6614a14d-2806-44f4-8a32-db521fd8ab59",
+          "title": "مدير عمليات أمن",
+          "city": "جدة",
+          "rerank_score": 0.3654530346393585
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة محضر طلبات في بريدة",
+      "role": "محضر طلبات",
+      "candidate_k": 20,
+      "expected_title": "order picker",
+      "known_target_ids": [
+        "1c98d90d-da81-4b3d-a5d2-1accf89a3489"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 1.840610199999901,
+      "embedding_seconds": 0.06802179999976943,
+      "faiss_seconds": 0.0003972000004068832,
+      "reranking_seconds": 1.7647010000000591,
+      "results": [
+        {
+          "job_id": "1c98d90d-da81-4b3d-a5d2-1accf89a3489",
+          "title": "order picker",
+          "city": "بريدة",
+          "rerank_score": 0.9826054573059082
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة مبرمج تطبيقات في المدينة المنورة",
+      "role": "مبرمج تطبيقات",
+      "candidate_k": 20,
+      "expected_title": "مبرمج تطبيقات",
+      "known_target_ids": [
+        "42461d53-fb66-4e16-b613-69d25cd1999d"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 2.201619599999958,
+      "embedding_seconds": 0.0626975999998649,
+      "faiss_seconds": 0.0003102000000581029,
+      "reranking_seconds": 2.1319155999999566,
+      "results": [
+        {
+          "job_id": "42461d53-fb66-4e16-b613-69d25cd1999d",
+          "title": "مبرمج تطبيقات",
+          "city": "المدينة المنورة",
+          "rerank_score": 0.9898529648780823
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن عمل في الهندسة المعمارية في الرياض",
+      "role": "الهندسة المعمارية",
+      "candidate_k": 20,
+      "expected_title": "مهندس معماري",
+      "known_target_ids": [
+        "bb438b06-16ab-4792-ab01-21684e3a91cb",
+        "dd41a0e8-f139-4272-b56c-137adb56f7a4",
+        "f1901f62-2014-4346-9ba8-761f9752e548"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 11.261946799999805,
+      "embedding_seconds": 0.06421290000025692,
+      "faiss_seconds": 0.00024780000012469827,
+      "reranking_seconds": 11.190270200000214,
+      "results": [
+        {
+          "job_id": "dd41a0e8-f139-4272-b56c-137adb56f7a4",
+          "title": "مهندس معماري",
+          "city": "الرياض",
+          "rerank_score": 0.9073344469070435
+        },
+        {
+          "job_id": "bb438b06-16ab-4792-ab01-21684e3a91cb",
+          "title": "مهندس معماري",
+          "city": "الرياض",
+          "rerank_score": 0.8036379218101501
+        },
+        {
+          "job_id": "f1901f62-2014-4346-9ba8-761f9752e548",
+          "title": "مهندس معماري",
+          "city": "الرياض",
+          "rerank_score": 0.7656333446502686
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة مهندس كهربائي في الجبيل",
+      "role": "مهندس كهربائي",
+      "candidate_k": 20,
+      "expected_title": "مهندس كهربائي",
+      "known_target_ids": [
+        "8784df54-c886-464c-9589-0d9def560e81"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 1.1997456999997667,
+      "embedding_seconds": 0.051084000000173546,
+      "faiss_seconds": 0.00026800000023285975,
+      "reranking_seconds": 1.143264299999828,
+      "results": [
+        {
+          "job_id": "8784df54-c886-464c-9589-0d9def560e81",
+          "title": "مهندس كهربائي",
+          "city": "الجبيل",
+          "rerank_score": 0.9932289123535156
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة في علاج اضطرابات النطق والتخاطب",
+      "role": "علاج اضطرابات النطق والتخاطب",
+      "candidate_k": 20,
+      "expected_title": "اخصائي نطق وتخاطب",
+      "known_target_ids": [
+        "d4b52151-87a8-46d2-96ef-c04f4aa20db1",
+        "dee372d3-e33c-4e98-8263-be8d85499158"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 12.425796900000023,
+      "embedding_seconds": 0.062451599999803875,
+      "faiss_seconds": 0.00023300000020753941,
+      "reranking_seconds": 12.355320099999972,
+      "results": [
+        {
+          "job_id": "dee372d3-e33c-4e98-8263-be8d85499158",
+          "title": "اخصائي نطق وتخاطب",
+          "city": "جازان",
+          "rerank_score": 0.5485742688179016
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة في صيانة المعدات الطبية في القطيف",
+      "role": "صيانة المعدات الطبية",
+      "candidate_k": 20,
+      "expected_title": "فني أجهزة طبية",
+      "known_target_ids": [
+        "0f9e1dcb-39a6-48a8-bc8e-416f73db0c96"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 1.8590445999998337,
+      "embedding_seconds": 0.051531099999920116,
+      "faiss_seconds": 0.00023809999993318343,
+      "reranking_seconds": 1.801661100000274,
+      "results": [
+        {
+          "job_id": "0f9e1dcb-39a6-48a8-bc8e-416f73db0c96",
+          "title": "فني أجهزة طبية",
+          "city": "القطيف",
+          "rerank_score": 0.9171940088272095
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة نادل في الجبيل",
+      "role": "نادل",
+      "candidate_k": 20,
+      "expected_title": "نادل",
+      "known_target_ids": [
+        "65d23e57-5b7f-4b1d-b2d4-7bbcb20c079b"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 1.1272367999999915,
+      "embedding_seconds": 0.05342269999982818,
+      "faiss_seconds": 0.0003234000000702508,
+      "reranking_seconds": 1.0681914000001598,
+      "results": [
+        {
+          "job_id": "65d23e57-5b7f-4b1d-b2d4-7bbcb20c079b",
+          "title": "نادل",
+          "city": "الجبيل",
+          "rerank_score": 0.8378568887710571
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن عمل في مجال التسويق في الرياض",
+      "role": "مجال التسويق",
+      "candidate_k": 20,
+      "expected_title": "أخصائي تسويق",
+      "known_target_ids": [
+        "d5c8a190-407c-42b8-ba45-feef5a6bb22c"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 12.730101999999988,
+      "embedding_seconds": 0.05612849999988612,
+      "faiss_seconds": 0.0002494000000297092,
+      "reranking_seconds": 12.66771209999979,
+      "results": [
+        {
+          "job_id": "d5c8a190-407c-42b8-ba45-feef5a6bb22c",
+          "title": "أخصائي تسويق",
+          "city": "الرياض",
+          "rerank_score": 0.6770505905151367
+        },
+        {
+          "job_id": "63eeb1c5-0226-4a7b-a553-f922966a6deb",
+          "title": "مدير تسويق",
+          "city": "الرياض",
+          "rerank_score": 0.33788278698921204
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة مندوب مبيعات في أبها",
+      "role": "مندوب مبيعات",
+      "candidate_k": 20,
+      "expected_title": "مندوب مبيعات",
+      "known_target_ids": [
+        "56abe0bf-176e-46df-b80c-e8cc281fc11d"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 1.5089863000002879,
+      "embedding_seconds": 0.0591948000001139,
+      "faiss_seconds": 0.0003544999999576248,
+      "reranking_seconds": 1.4424964999998338,
+      "results": [
+        {
+          "job_id": "56abe0bf-176e-46df-b80c-e8cc281fc11d",
+          "title": "مندوب مبيعات",
+          "city": "أبها",
+          "rerank_score": 0.9863923192024231
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة في مجال الهندسة المدنية",
+      "role": "مجال الهندسة المدنية",
+      "candidate_k": 20,
+      "expected_title": "مهندس مدني",
+      "known_target_ids": [
+        "31798b7c-a1a9-4b0e-b8f8-d2397b1cd886",
+        "559c62a1-b5d9-45d1-91a5-fd3231366fb7",
+        "7f8cf8fd-5865-44dd-b5d3-c5a2144994d1",
+        "c300f7fd-9407-4ac0-82b1-2b0983518a26"
+      ],
+      "hit": true,
+      "reciprocal_rank": 1.0,
+      "no_match_correct": null,
+      "seconds": 11.840085199999976,
+      "embedding_seconds": 0.05167389999996885,
+      "faiss_seconds": 0.00031099999978323467,
+      "reranking_seconds": 11.78129250000029,
+      "results": [
+        {
+          "job_id": "c300f7fd-9407-4ac0-82b1-2b0983518a26",
+          "title": "مهندس مدني",
+          "city": "بقيق",
+          "rerank_score": 0.9409266710281372
+        },
+        {
+          "job_id": "7f8cf8fd-5865-44dd-b5d3-c5a2144994d1",
+          "title": "مهندس مدني",
+          "city": "الرياض",
+          "rerank_score": 0.9162763357162476
+        },
+        {
+          "job_id": "559c62a1-b5d9-45d1-91a5-fd3231366fb7",
+          "title": "مهندس مدني",
+          "city": "جدة",
+          "rerank_score": 0.849215030670166
+        },
+        {
+          "job_id": "31798b7c-a1a9-4b0e-b8f8-d2397b1cd886",
+          "title": "مهندس مدني",
+          "city": "الدمام",
+          "rerank_score": 0.30991828441619873
+        }
+      ]
+    },
+    {
+      "query": "أبحث عن وظيفة رائد فضاء في الرياض",
+      "role": "رائد فضاء",
+      "candidate_k": 20,
+      "expected_title": null,
+      "known_target_ids": [],
+      "hit": null,
+      "reciprocal_rank": null,
+      "no_match_correct": true,
+      "seconds": 12.872958899999958,
+      "embedding_seconds": 0.0467014000000745,
+      "faiss_seconds": 0.0002316999998583924,
+      "reranking_seconds": 12.820257599999877,
+      "results": []
+    },
+    {
+      "query": "أبحث عن وظيفة طبيب أسنان في اليابان",
+      "role": "طبيب اسنان اليابان",
+      "candidate_k": 20,
+      "expected_title": null,
+      "known_target_ids": [],
+      "hit": null,
+      "reciprocal_rank": null,
+      "no_match_correct": true,
+      "seconds": 13.179104400000142,
+      "embedding_seconds": 0.04855300000008356,
+      "faiss_seconds": 0.00027580000005400507,
+      "reranking_seconds": 13.12355579999985,
+      "results": []
+    },
+    {
+      "query": "أبحث عن وظيفة مهندس تعدين في نيوزيلندا",
+      "role": "مهندس تعدين نيوزيلندا",
+      "candidate_k": 20,
+      "expected_title": null,
+      "known_target_ids": [],
+      "hit": null,
+      "reciprocal_rank": null,
+      "no_match_correct": true,
+      "seconds": 11.864539899999727,
+      "embedding_seconds": 0.05835209999986546,
+      "faiss_seconds": 0.00025169999980789726,
+      "reranking_seconds": 11.798296899999968,
+      "results": []
+    },
+    {
+      "query": "أبحث عن وظيفة مدرب تنانين على كوكب المريخ",
+      "role": "مدرب تنانين كوكب المريخ",
+      "candidate_k": 20,
+      "expected_title": null,
+      "known_target_ids": [],
+      "hit": null,
+      "reciprocal_rank": null,
+      "no_match_correct": true,
+      "seconds": 13.36104609999984,
+      "embedding_seconds": 0.05406200000015815,
+      "faiss_seconds": 0.00025419999974474194,
+      "reranking_seconds": 13.298197099999925,
+      "results": []
+    }
+  ],
+  "summaries": [
+    {
+      "candidate_k": 20,
+      "hit_at_5": 0.8846153846153846,
+      "mrr_at_5": 0.8846153846153846,
+      "no_match_accuracy": 1,
+      "median_retrieval_seconds": 13.1749719500001
+    }
+  ],
+  "metadata": [
+    {
+      "query": "هل توجد وظائف عن بعد؟",
+      "expected_matches": 4,
+      "returned": 4,
+      "passed": true,
+      "seconds": 0.21420199999965917,
+      "answer": "وجدت **4** وظيفة مطابقة للشروط في البيانات المجمّعة. [1] [2] [3] [4]"
+    },
+    {
+      "query": "أبحث عن وظيفة بدون خبرة",
+      "expected_matches": 58,
+      "returned": 5,
+      "passed": true,
+      "seconds": 0.010537399999975605,
+      "answer": "وجدت **58** وظيفة مطابقة للشروط في البيانات المجمّعة. إليك أحدث 5 نتائج بحسب تاريخ النشر. [1] [2] [3] [4] [5]"
+    },
+    {
+      "query": "أبحث عن وظيفة براتب أكثر من 10000 ريال",
+      "expected_matches": 1,
+      "returned": 1,
+      "passed": true,
+      "seconds": 0.010697499999878346,
+      "answer": "وجدت **1** وظيفة مطابقة للشروط في البيانات المجمّعة. [1] المقارنة بالريال السعودي، شهريًا."
+    }
+  ],
+  "generation": []
+}
